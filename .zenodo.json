@@ -1,0 +1,12 @@
+{
+  "title": "SCPN-QC-MITIGATION",
+  "description": "Methods for estimating and reducing measurement and execution error, with explicit assumptions and uncertainty.",
+  "creators": [
+    {
+      "name": "Šotek, Miroslav",
+      "orcid": "0009-0009-3560-0851"
+    }
+  ],
+  "license": "AGPL-3.0-or-later",
+  "upload_type": "software"
+}
