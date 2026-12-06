@@ -1,0 +1,12 @@
+{
+  "capabilities": [],
+  "claims": [],
+  "evidence_maturity": "architecture_only",
+  "lifecycle": "public_repository",
+  "qualified_owned_schema_ids": [],
+  "repository_name": "SCPN-QC-MITIGATION",
+  "source_metadata": {
+    "path": "repository-domain.json",
+    "sha256": "bd8c383e4f66b70970cdd06c266a178fd037e15cebaa9fd8bd6f604e4b7c9dfc"
+  }
+}

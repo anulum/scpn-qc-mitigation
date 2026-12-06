@@ -1,12 +1,19 @@
 {
-  "title": "SCPN-QC-MITIGATION",
-  "description": "Methods for estimating and reducing measurement and execution error, with explicit assumptions and uncertainty.",
   "creators": [
     {
+      "affiliation": "ANULUM",
       "name": "Šotek, Miroslav",
       "orcid": "0009-0009-3560-0851"
     }
   ],
+  "description": "Architecture-only repository validation tooling and design for quantum error mitigation: technique taxonomy, calibration identity, mitigated estimates with uncertainty beside raw values, and explicit abstention. No technique or record schema is released.",
+  "keywords": [
+    "error mitigation",
+    "readout calibration",
+    "quantum computing",
+    "uncertainty"
+  ],
   "license": "AGPL-3.0-or-later",
+  "title": "SCPN QC Mitigation",
   "upload_type": "software"
 }
