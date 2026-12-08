@@ -17,6 +17,7 @@
   "datePublished": "2026-12-08",
   "description": "Architecture-only repository validation tooling and design for quantum error mitigation: technique taxonomy, calibration identity, mitigated estimates with uncertainty beside raw values, and explicit abstention. No technique or record schema is released.",
   "developmentStatus": "https://www.repostatus.org/#concept",
+  "identifier": "https://doi.org/10.5281/zenodo.24981624",
   "issueTracker": "https://github.com/anulum/scpn-qc-mitigation/issues",
   "keywords": [
     "error mitigation",
