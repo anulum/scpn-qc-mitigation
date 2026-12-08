@@ -17,6 +17,7 @@ Mitigated values are easy to overstate: a correction applied with the wrong cali
 ## Decision
 
 **What SCPN QC Mitigation owns:**
+
 - technique;
 - calibration input;
 - mitigated estimate;
@@ -40,6 +41,7 @@ Mitigated values are easy to overstate: a correction applied with the wrong cali
 **What it cannot qualify:** unimplemented schemas, checks or records.
 
 **Architectural consequences:**
+
 - Every estimate records its calibration and checked assumptions.
 - Independent verification lives in Mitigation Witness, not here.
 - A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.

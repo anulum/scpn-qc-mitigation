@@ -33,6 +33,7 @@ SCPN QC Mitigation is part of the **SCPN Quantum Computing Systems** group (SCPN
 There is no mitigate or calibrate command, no registered record format, and no mitigated estimate or calibration.
 
 **What does not exist yet:**
+
 - a mitigation technique or its CI;
 - a calibration input or mitigated estimate;
 - an abstention record;
@@ -62,6 +63,7 @@ There is no mitigate or calibrate command, no registered record format, and no m
 **Downstream:** experimenters on noisy devices and SCPN QC Bench read its estimates; Mitigation Witness checks them independently.
 
 **Explicit non-claims and operating boundaries:**
+
 - A missing calibration supplier or a swapped bit order leads to refusal or abstention, never to a silent correction.
 - Every mitigated estimate is reported beside its raw value and uncertainty.
 - Mitigation is not error correction and is not presented as such.
@@ -70,6 +72,7 @@ There is no mitigate or calibrate command, no registered record format, and no m
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -92,6 +95,7 @@ None of the planned record schemas is registered or qualified by this foundation
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service, released package or DOI;
 - a public CI status;
 - a mitigated estimate, a calibration or an abstention.
@@ -117,6 +121,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

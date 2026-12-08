@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - raw measurement results;
 - calibration data and its supplier;
 - technique settings.
 
 They grant no authority to:
+
 - use a calibration from another epoch;
 - hide the raw value;
 - present mitigation as error correction.
