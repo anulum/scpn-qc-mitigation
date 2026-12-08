@@ -4309,7 +4309,7 @@
       ".github/workflows/sbom.yml": "29c413e42359d70b9a086878ae53c6f5d19e240cf7abfb8e690df52b7cf329bb",
       ".github/workflows/scorecard.yml": "fd59d590c0b1e9b4a2450ff137613dc17da939fc83a8a850bac631943e0de2d0",
       ".github/workflows/security-audit.yml": "d73633c9d34688d8b8214defd16ad66e55823d6015431d5f4f903842231d098e",
-      ".pre-commit-config.yaml": "5daef19ff50a80a26e88a235211e47a754b61f0f910373cee9b5071fb27d559d",
+      ".pre-commit-config.yaml": "31a058f35a2f1fc92112401aed8c101ee61920a826c4f45419a2b4a5b1344d38",
       "Makefile": "9777b1b97681c67ed387a7da5b3dd579fb82ac3b7d9765d9e11ec028e04fdd13",
       "native-tool-provenance.json": "107c8d1f397c298f38c2e6499e1e089115f05726c1a5789fae91e61a325cc521",
       "pyproject.toml": "8434b9420cba5c70d3215495db5968c29b801ae64eff9537e4f624f97c667e89",
