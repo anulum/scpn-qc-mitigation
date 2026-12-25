@@ -16,9 +16,9 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "SCPN-QC-MITIGATION",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "e8b7facd28e3d60e6e4bee9a07504e2820375729ad9247dad47e7b13c4ef1f52",
+    "development_lock_sha256": "ba9303464ee0f8937b501e6b79ead7572dfe61ab7d36a2d7fcfd70e787c6d85c",
     "supported_range": ">=3.13.16,<3.14"
   },
   "validation_profile": {
