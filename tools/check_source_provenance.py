@@ -65,6 +65,8 @@ SELECTED_ORIGINALS = {
     "docs/assets/fortis_studio_logo.jpg": "2ca030309b1c4a8dafcf0cf9de57d2b44fa6ff7725aa915ddb1bdd4718dc9b06",
     "docs/assets/scpn_qc_mitigation_header.png": "ca98355ec774e550f3e0752493521909091543b2055a76d2bdae0f8a49b486d7",
     "docs/assets/protoscience_logo.png": "2d6a47a48250952212f9502d1f74801f3911547650b0091826b9ae24b97b5550",
+    "tools/native-licences/lychee/LICENSE-MIT": "7175e5dd1db3111bbab4e5bafcab2544780452bb6ca8f347b0187446498630d1",
+    "tools/native-licences/osv-scanner/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
 }
 COMMENT_SUFFIXES = frozenset(
     {".py", ".md", ".yml", ".yaml", ".toml", ".cff", ".in", ".txt", ".ini", ".css"}
