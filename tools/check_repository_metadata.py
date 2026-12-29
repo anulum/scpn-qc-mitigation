@@ -22,7 +22,7 @@ REPOSITORY_NAME = "SCPN-QC-MITIGATION"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/scpn-qc-mitigation"
-LOCK_SHA256 = "6153a4868b94c247055f86cc8c7b37615703a1d36cb0f11de32abea093ace6bf"
+LOCK_SHA256 = "5c2099b091500d01d8e9200ccf51ef9b2499d9b90084b81af2aac00d503e96e5"
 MAX_INPUT_BYTES = 1_048_576
 #: The five record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
